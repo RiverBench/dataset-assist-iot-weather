@@ -74,10 +74,10 @@ The dataset is a real application of RDF streaming (originally streamed over MQT
         rdfs:comment "Each stream element corresponds to one set of measurements from the weather station. Data was collected every 10 seconds."@en
     ] ;
     rb:conformsToRdf11 true ;
-    rb:conformsToRdfStarDraft_20211217 true ;
+    rb:conformsToRdf12 true ;
     rb:usesGeneralizedRdfDatasets false ;
     rb:usesGeneralizedTriples false ;
-    rb:usesRdfStar false ;
+    rb:usesTripleTerms false ;
     
     # Extra metadata
     dcat:temporalResolution "PT10S"^^xsd:duration ;
